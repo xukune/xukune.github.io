@@ -228,7 +228,7 @@ main {
 }
 
 .section {
-  padding: 92px 0 0;
+  padding: 76px 0 0;
 }
 
 .section__head {
@@ -273,7 +273,7 @@ main {
 /* ---------- Hero ---------- */
 
 .hero {
-  padding: 56px 0 8px;
+  padding: 44px 0 0;
 }
 
 .hero__inner {

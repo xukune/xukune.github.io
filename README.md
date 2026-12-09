@@ -4,8 +4,8 @@
 
 ## 在线访问
 
-- 站点地址：（部署完成后补充）
-- 代码仓库：（推送完成后补充）
+- 站点地址：https://xukune.github.io/
+- 代码仓库：https://github.com/xukune/xukune.github.io
 
 ## 技术栈
 

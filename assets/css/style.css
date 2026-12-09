@@ -1,0 +1,48 @@
+/* v1 基础样式：只保证结构和可读性，视觉重构放到下一次提交 */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+  color: #222;
+  background: #fff;
+  line-height: 1.7;
+}
+
+.site-header {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  padding: 16px 24px;
+  border-bottom: 1px solid #eee;
+}
+
+.logo { font-weight: 700; text-decoration: none; color: #222; }
+.nav { display: flex; gap: 16px; flex-wrap: wrap; }
+.nav a { color: #555; text-decoration: none; font-size: 14px; }
+
+main { max-width: 800px; margin: 0 auto; padding: 32px 24px; }
+
+.hero { padding: 40px 0; }
+.kicker { color: #888; letter-spacing: 2px; font-size: 12px; }
+.hero h1 { font-size: 32px; margin: 8px 0 12px; }
+.lead { color: #555; max-width: 560px; }
+
+.actions { display: flex; gap: 12px; margin-top: 20px; }
+.btn { padding: 8px 16px; border: 1px solid #333; text-decoration: none; color: #222; font-size: 14px; }
+.btn.primary { background: #222; color: #fff; }
+
+.section { padding: 32px 0; border-top: 1px solid #eee; }
+.section h2 { font-size: 22px; margin: 0 0 16px; }
+
+.skill-list, .contact-list { padding-left: 20px; }
+
+.cards { display: grid; gap: 16px; }
+.card { border: 1px solid #eee; padding: 16px; }
+.card h3 { margin: 0 0 8px; font-size: 16px; }
+
+.timeline { list-style: none; padding: 0; }
+.timeline li { margin-bottom: 16px; }
+.timeline time { font-weight: 600; font-size: 14px; }
+
+.site-footer { border-top: 1px solid #eee; padding: 24px; text-align: center; font-size: 13px; color: #888; }

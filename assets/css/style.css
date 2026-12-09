@@ -283,6 +283,11 @@ main {
   align-items: center;
 }
 
+/* 子项允许收缩，避免终端卡的长行把移动端页面顶宽 */
+.hero__inner > * { min-width: 0; }
+
+.terminal { min-width: 0; }
+
 .eyebrow {
   display: inline-flex;
   align-items: center;

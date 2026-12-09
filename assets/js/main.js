@@ -1,5 +1,5 @@
 /* =========================================================
-   XuKun · 技术学习主页  —  交互脚本
+   xukun · 技术学习主页  —  交互脚本
    1. 顶栏滚动态
    2. 滚动入场（IntersectionObserver）
    3. 首屏打字机
@@ -159,7 +159,7 @@
 
   const copyBtn = document.getElementById("copyEmail");
   if (copyBtn) {
-    const EMAIL = "hello@example.com";
+    const EMAIL = "xukunji62@gmail.com";
     const original = copyBtn.textContent;
 
     copyBtn.addEventListener("click", async () => {
